@@ -1,0 +1,15 @@
+# Python 
+__pycache__/
+*.pyc 
+
+# models 
+models/
+*.h5 
+*.keras 
+
+# Data
+data/raw/*.csv 
+
+# Env 
+.env 
+venv/

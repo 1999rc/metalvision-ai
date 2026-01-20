@@ -1,5 +1,5 @@
 
-date,metal_price_per_kg,currency
+date,metal,price_per_kg,currency
 2024-01-01,copper,709,INR
 2024-01-02,copper,710,INR
 2024-01-03,copper,715,INR
