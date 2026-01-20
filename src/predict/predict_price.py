@@ -1,3 +1,4 @@
+import argparse
 import numpy as np 
 from tensorflow.keras.models import load_model 
 from sklearn.preprocessing import MinMaxScaler 
@@ -19,5 +20,8 @@ def predict_next_price(csv_path,metal):
 
     return float(prediction[0][0])
 if __name__=='__main__':
-    price=predict_next_price('data/raw/metal_price.csv','copper' )
-    print(f'Predicted next Copper price:${price:.2f}/kg')
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--metal',required=True)
+    args=parser.parse_args()
+    price=predict_next_price('data/raw/metal_price.csv',args.metal )
+    print(f'Predicted next price:${args.metal}:price: {price:.2f}/kg')
